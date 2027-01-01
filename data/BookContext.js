@@ -3,7 +3,7 @@ import { createContext, useContext, useEffect, useState } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { MOCK_BOOKS } from "./mockData";
 
-const STORAGE_KEY = "@tusach_books_v1";
+const STORAGE_KEY = "@tusach_books_v2";
 const BookContext = createContext();
 
 export function BookProvider({ children }) {

@@ -21,6 +21,8 @@ export const CATEGORIES = [
   "Công nghệ",
   "Kinh tế",
   "Tâm lý",
+  "Lịch sử",
+  "Khoa học",
 ];
 
 export const STATUSES = [
