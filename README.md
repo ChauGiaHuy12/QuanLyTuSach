@@ -1,2 +1,2 @@
-# -nCu-iK-
+# Châu Gia Huy
 Đồ án cuối kỳ 
